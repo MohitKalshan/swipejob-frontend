@@ -1,0 +1,38 @@
+{
+  "name": "swiperight-jobs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "supabase db push",
+    "db:reset": "supabase db reset"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.0.0",
+    "@supabase/supabase-js": "^2.38.0",
+    "dotenv": "^17.2.3",
+    "framer-motion": "^11.0.0",
+    "next": "^16.0.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-hot-toast": "^2.4.1",
+    "swr": "^2.2.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^16.0.0",
+    "postcss": "^8.4.31",
+    "prettier": "^3.0.3",
+    "supabase": "^1.123.0",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.6.0"
+  }
+}
